@@ -1,7 +1,7 @@
 ---
 name: bot-vibe-avatar
 description: 把用户提供的角色或人物图重构成极简 2D bot 图标（两颗黑色胶囊眼、倾斜极限特写、炭黑背景、保留原角色辨识特征）时使用。
-version: 0.1.0
+version: 0.1.3
 ---
 
 # 使用方式
